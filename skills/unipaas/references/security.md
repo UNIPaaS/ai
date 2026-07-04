@@ -7,8 +7,9 @@ transfers, vendor onboarding, webhook config) runs server-to-server.
 For client-side platform embeds, exchange the private key for a short-lived, scoped /authorize access
 token and put that token on the client, never the key. Request only the scopes the surface needs (usually
 tied to a vendorId); the token is short-lived, so refresh it server-side rather than widening its scope or
-lifetime. A public zero-state token covers the pre-onboarding case where no vendor exists yet. Buyer
-payment surfaces use the per-checkout sessionToken instead, which scopes the client to one checkout. See
+lifetime. For the pre-onboarding case where no vendor exists yet, call /authorize with no vendorId to get
+a public access token; it powers the zero-state view of the platform embeds. Buyer payment surfaces use
+the per-checkout sessionToken instead, which scopes the client to one checkout. See
 `references/client-embeds.md` for which surface uses which token. Make write calls idempotent with the
 requestId header so a retry cannot double-charge or double-pay.
 

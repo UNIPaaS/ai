@@ -25,6 +25,6 @@ notified of vendor balance and payout activity rather than polling.
 
 Fetch for specifics (objects, endpoints, payloads, scheduling):
 - Accounts and transfers: `/docs/ewallets-overview/`, `/docs/transfer-between-ewallets/`.
-- Payouts: `/docs/pay-out-funds-overview/`, `/docs/register-new-vendor-payment-option-1/` (create),
+- Payouts: `/docs/pay-out-funds-overview/`, `/docs/create-payout/` (create),
   `/docs/commit-cancel-payout/` (commit/cancel), `/docs/get-payouts/`,
-  `/docs/edit-vendor-payment-option-1/` (payout options), `/docs/payouts-from-unipaas-portal/` (scheduling).
+  `/docs/payout-options/` (payout options), `/docs/payouts-from-unipaas-portal/` (scheduling).

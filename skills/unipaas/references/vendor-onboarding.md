@@ -1,9 +1,9 @@
 # Vendor onboarding
 
 Register your sub-merchants (vendors) so they can accept payments and be paid out. Unipaas runs the
-KYC/KYB verification; you supply what you already know about the vendor to raise conversion. Two vendor
-types: companies (privately held) and individuals / sole traders. Send the `type` on creation so Unipaas
-asks for the right fields.
+KYC/KYB verification; you supply what you already know about the vendor to raise conversion. Three vendor
+types: individuals / sole traders (`individual`), registered companies (`company`), and non-profits /
+associations (`non-profit`). Send the `type` on creation so Unipaas asks for the right fields.
 
 The flow is three steps:
 
