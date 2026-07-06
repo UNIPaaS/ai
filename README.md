@@ -29,6 +29,16 @@ Once installed, ask your agent things like:
     claude plugin marketplace add UNIPaaS/agent-skills
     claude plugin install unipaas@unipaas
 
+### Going live in one prompt? (paas.build)
+
+If you want your agent to also *open the merchant account itself* — sandbox + production, the same
+session — add the [paas.build MCP server](https://github.com/UNIPaaS/paas-build-mcp)
+(official registry: `io.github.UNIPaaS/paas-build-mcp`):
+
+    claude mcp add paas-build -- npx -y @paasbuild/mcp
+
+Then: *"take my business live."*
+
 ### Codex
 
     codex plugin marketplace add UNIPaaS/agent-skills
